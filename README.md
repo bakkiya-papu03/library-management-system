@@ -1,2 +1,4 @@
 # library-management-system
-agile project for managing library books and students
+To develop a simple application
+for managing books, students
+and book borrowing details.
